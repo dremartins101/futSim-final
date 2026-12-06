@@ -43,7 +43,7 @@ public abstract class PositionProfile {
 		double teammateBonus = 0.8 + reputation / 250.0;
 
 		// More dif. comp.
-		double competitionDifficulty = 07. + reputation / 250.0;
+		double competitionDifficulty = 0.7 + reputation / 250.0;
 
 		return teammateBonus / competitionDifficulty;
 	}
