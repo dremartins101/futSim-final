@@ -6,7 +6,7 @@ public class Club {
 	private String country;
 	private String league;
 
-	public Club(String name, int reputation, int financialStrength, int trophyPotential){
+	public Club(String name, String country, String league, int reputation, int financialStrength, int trophyPotential){
 		this.name = name;
 		this.country = country;
 		this.league = league;
