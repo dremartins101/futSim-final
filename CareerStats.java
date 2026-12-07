@@ -92,6 +92,14 @@ public class CareerStats {
 		System.out.println("Assists: " + assists);
 	}
 
+	public void displayPeriodStats(String position) {
+		displayBasicStats();
+
+		if (position.equals("GK") || position.equals("CB") || position.equals("LB") || position.equals("RB") || position.equals("CDM")){
+		System.out.println("Clean sheets: " + cleanSheets);
+		}
+	}	
+
 	public void displayStats(){
 		displayBasicStats();
 		System.out.println("Clean Sheets: " + cleanSheets);
