@@ -1,7 +1,7 @@
 public class TestMidfielderProfile {
     public static void main(String[] args) {
 
-        Player player = new Player("South America", "CDM");
+        Player player = new Player("South America", "CM");
 
         Club club = new Club("Crystal Palace", "England",
                             "Premier League", 65, 72, 35);
