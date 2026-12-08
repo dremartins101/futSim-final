@@ -1,6 +1,6 @@
 public class TransferOffer{
 	private Club offeringClub;
-	private double TransferFee;
+	private double transferFee;
 
 	public TransferOffer(Club offeringClub, double transferFee){
 		this.offeringClub = offeringClub;

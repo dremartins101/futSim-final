@@ -6,6 +6,10 @@ public class Player {
 	private String continent;
 	private String position;
 	private double marketValue;
+	private double peakMarketValue;
+	private int peakRating;
+	private double highestTransferFee;
+	private double totalTransferFees;
 	private Club currentClub;
 	private CareerStats stats;
 	private PositionProfile profile;
@@ -17,6 +21,10 @@ public class Player {
 		age = 16;
 		rating = 60;
 		marketValue = 0;
+		peakMarketValue = 0;
+		peakRating = 60;
+		highestTransferFee = 0;
+		totalTransferFees = 0;
 		currentClub = null;
 		stats = new CareerStats();
 		careerHistory = new ArrayList<Club>();
@@ -60,6 +68,10 @@ public class Player {
 
 	public void setMarketValue(double marketValue){
 		this.marketValue = marketValue;
+
+		if (marketValue > peakMarketValue) {
+			peakMarketValue = marketValue;
+		}
 	}
 	
 	public void setProfile(PositionProfile profile){
@@ -76,6 +88,30 @@ public class Player {
 		if (rating < 40){
 			rating = 40;
 		}
+
+		if (rating > peakRating) {
+			peakRating = rating;
+		}
+	}
+
+	public void recordTransfer(double fee){
+		totalTransferFees += fee;
+
+		if (fee > highestTransferFee){
+			highestTransferFee = fee;
+		}
+	}
+
+	public int getPeakRating(){
+		return peakRating;
+	}
+	
+	public double getHighestTransferFee(){
+		return highestTransferFee;
+	}
+
+	public double getTotalTransferFees(){
+		return totalTransferFees;
 	}
 
 	public void setCurrentClub(Club club){
