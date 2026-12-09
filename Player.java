@@ -105,6 +105,10 @@ public class Player {
 	public int getPeakRating(){
 		return peakRating;
 	}
+
+	public double getPeakMarketValue(){
+		return peakMarketValue;
+	}
 	
 	public double getHighestTransferFee(){
 		return highestTransferFee;
@@ -112,6 +116,17 @@ public class Player {
 
 	public double getTotalTransferFees(){
 		return totalTransferFees;
+	}
+
+	public void displayCareerRecords() {
+		System.out.println("Peak Rating: " + peakRating);
+
+		System.out.printf("Peak Market Value: EUR %.2f million%n", 
+				peakMarketValue / 1000000);
+		System.out.printf("Highest Transfer Fee: EUR %.2f million%n",
+				highestTransferFee / 1000000);
+		System.out.printf("Total Transfer Fees: EUR %.2f million%n",
+				totalTransferFees / 1000000);
 	}
 
 	public void setCurrentClub(Club club){

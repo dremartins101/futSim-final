@@ -68,6 +68,7 @@ public class TestTransferEngine {
 
                     player.setCurrentClub(selected.getOfferingClub());
                     player.setMarketValue(selected.getTransferFee());
+		    player.recordTransfer(selected.getTransferFee());
 
                     System.out.println("Joined " + player.getCurrentClub());
                 }
@@ -77,6 +78,9 @@ public class TestTransferEngine {
         System.out.println("\nFINAL CAREER STATS");
         player.getStats().displayStats();
         player.displayCareerHistory();
+
+	System.out.println("\nCAREER RECORDS");
+	player.displayCareerRecords();
     }
 }
 
